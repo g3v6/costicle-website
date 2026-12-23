@@ -12,7 +12,7 @@
   var THEME_KEY = 'dada-theme';
 
   var css = [
-    '.sk-nav{position:fixed;top:0;left:0;right:0;z-index:9990;height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 max(22px, calc((100vw - 760px)/2));',
+    '.sk-nav{position:fixed;top:0;left:0;right:0;z-index:9990;height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 max(18px, calc((100vw - 1180px)/2));',
     'background:rgba(250,251,252,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);',
     'font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;',
     'transform:translateY(0);transition:transform .28s ease,background-color .18s ease;}',
