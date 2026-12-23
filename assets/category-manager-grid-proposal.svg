@@ -1,0 +1,181 @@
+<svg role="img" viewBox="0 0 680 680" xmlns="http://www.w3.org/2000/svg" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+<title>分类管理页宫格化改版示意</title>
+<desc>一级分类改为五列宫格，点格子切换下方二级标签条，格子角标进入编辑，宫格末尾新增一级，标签条末尾新增二级。</desc>
+<defs>
+<symbol id="i-utensils" viewBox="0 0 24 24" fill="none" stroke="#5F5E5A" stroke-width="1.8" stroke-linecap="round"><path d="M7 3v18M4 3v5a3 3 0 0 0 6 0V3M17 3v18"/></symbol>
+<symbol id="i-car" viewBox="0 0 24 24" fill="none" stroke="#5F5E5A" stroke-width="1.8" stroke-linejoin="round"><path d="M3 13l2-6h14l2 6v5h-3v-2H6v2H3z"/><circle cx="7" cy="16" r="1.3"/><circle cx="17" cy="16" r="1.3"/></symbol>
+<symbol id="i-bag" viewBox="0 0 24 24" fill="none" stroke="#5F5E5A" stroke-width="1.8" stroke-linejoin="round"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="#5F5E5A" stroke-width="1.8" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9H3z"/><path d="M9 20v-6h6v6"/></symbol>
+<symbol id="i-music" viewBox="0 0 24 24" fill="none" stroke="#5F5E5A" stroke-width="1.8" stroke-linecap="round"><path d="M9 18V6l10-2v12"/><circle cx="6" cy="18" r="3"/><circle cx="16" cy="16" r="3"/></symbol>
+<symbol id="i-cross" viewBox="0 0 24 24" fill="none" stroke="#5F5E5A" stroke-width="1.8" stroke-linejoin="round"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="#5F5E5A" stroke-width="1.8" stroke-linejoin="round"><path d="M4 4h7a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4zM20 4h-7a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h7z"/></symbol>
+<symbol id="i-plane" viewBox="0 0 24 24" fill="none" stroke="#5F5E5A" stroke-width="1.8" stroke-linejoin="round"><path d="M21 3L3 10l7 3 3 7z"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="#5F5E5A" stroke-width="1.8" stroke-linejoin="round"><path d="M12 20s-8-5-8-11a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 6-8 11-8 11z"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="#5F5E5A" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24" fill="none" stroke="#5F5E5A" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></symbol>
+<symbol id="i-coin" viewBox="0 0 24 24" fill="none" stroke="#5F5E5A" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M8 9h8M12 9v9M9 13h6"/></symbol>
+<symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="#5F5E5A" stroke-width="1.8" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
+<symbol id="i-receipt" viewBox="0 0 24 24" fill="none" stroke="#5F5E5A" stroke-width="1.8" stroke-linejoin="round"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></symbol>
+<clipPath id="screenClip"><rect x="62" y="450" width="272" height="44"/></clipPath>
+</defs>
+
+<rect x="48" y="24" width="300" height="596" rx="38" fill="#FFFFFF" stroke="#D3D1C7" stroke-width="0.8"/>
+
+<text x="66" y="48" font-size="11" font-weight="600" fill="#2C2C2A">9:41</text>
+<rect x="306" y="42" width="2.5" height="5" rx="1" fill="#5F5E5A"/>
+<rect x="311" y="39" width="2.5" height="8" rx="1" fill="#5F5E5A"/>
+<rect x="316" y="36" width="2.5" height="11" rx="1" fill="#5F5E5A"/>
+<rect x="324" y="39" width="16" height="8" rx="2" fill="none" stroke="#5F5E5A" stroke-width="1"/>
+<rect x="325.5" y="40.5" width="11" height="5" rx="1" fill="#5F5E5A"/>
+
+<path d="M80 76l-5 5 5 5" fill="none" stroke="#5F5E5A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="94" y="84" font-size="13" font-weight="600" fill="#2C2C2A">分类管理</text>
+<circle cx="322" cy="80" r="13" fill="#E6F1FB"/>
+<path d="M322 74v12M316 80h12" stroke="#185FA5" stroke-width="1.8" stroke-linecap="round"/>
+
+<rect x="62" y="104" width="272" height="34" rx="10" fill="#F1F3F6"/>
+<rect x="64" y="106" width="88.7" height="30" rx="8" fill="#185FA5"/>
+<text x="108" y="126" font-size="11.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">支出</text>
+<text x="199" y="126" font-size="11.5" fill="#5F5E5A" text-anchor="middle">收入</text>
+<text x="290" y="126" font-size="11.5" fill="#5F5E5A" text-anchor="middle">转账</text>
+
+<text x="62" y="170" font-size="13" font-weight="600" fill="#2C2C2A">一级分类</text>
+<text x="334" y="170" font-size="11" fill="#888780" text-anchor="end">编辑入口在角标</text>
+
+<rect x="62" y="180" width="36" height="36" rx="10" fill="#E6F1FB" stroke="#185FA5" stroke-width="1.6"/>
+<use href="#i-utensils" x="66" y="184" width="28" height="28" style="stroke:#185FA5"/>
+<text x="80" y="228" font-size="11.5" font-weight="600" fill="#185FA5" text-anchor="middle">餐饮</text>
+<circle cx="94" cy="184" r="7" fill="#185FA5"/><circle cx="91.8" cy="184" r="1" fill="#FFFFFF"/><circle cx="94" cy="184" r="1" fill="#FFFFFF"/><circle cx="96.2" cy="184" r="1" fill="#FFFFFF"/>
+<rect x="118" y="180" width="36" height="36" rx="10" fill="#F1F3F6"/>
+<use href="#i-car" x="122" y="184" width="28" height="28"/>
+<text x="136" y="228" font-size="11.5" fill="#444441" text-anchor="middle">交通</text>
+<circle cx="150" cy="184" r="7" fill="#534AB7"/><circle cx="147.8" cy="184" r="1" fill="#FFFFFF"/><circle cx="150" cy="184" r="1" fill="#FFFFFF"/><circle cx="152.2" cy="184" r="1" fill="#FFFFFF"/>
+<rect x="174" y="180" width="36" height="36" rx="10" fill="#F1F3F6"/>
+<use href="#i-bag" x="178" y="184" width="28" height="28"/>
+<text x="192" y="228" font-size="11.5" fill="#444441" text-anchor="middle">购物</text>
+<circle cx="206" cy="184" r="7" fill="#534AB7"/><circle cx="203.8" cy="184" r="1" fill="#FFFFFF"/><circle cx="206" cy="184" r="1" fill="#FFFFFF"/><circle cx="208.2" cy="184" r="1" fill="#FFFFFF"/>
+<rect x="230" y="180" width="36" height="36" rx="10" fill="#F1F3F6"/>
+<use href="#i-home" x="234" y="184" width="28" height="28"/>
+<text x="248" y="228" font-size="11.5" fill="#444441" text-anchor="middle">居家</text>
+<circle cx="262" cy="184" r="7" fill="#534AB7"/><circle cx="259.8" cy="184" r="1" fill="#FFFFFF"/><circle cx="262" cy="184" r="1" fill="#FFFFFF"/><circle cx="264.2" cy="184" r="1" fill="#FFFFFF"/>
+<rect x="286" y="180" width="36" height="36" rx="10" fill="#F1F3F6"/>
+<use href="#i-music" x="290" y="184" width="28" height="28"/>
+<text x="304" y="228" font-size="11.5" fill="#444441" text-anchor="middle">娱乐</text>
+<circle cx="318" cy="184" r="7" fill="#534AB7"/><circle cx="315.8" cy="184" r="1" fill="#FFFFFF"/><circle cx="318" cy="184" r="1" fill="#FFFFFF"/><circle cx="320.2" cy="184" r="1" fill="#FFFFFF"/>
+
+<rect x="62" y="240" width="36" height="36" rx="10" fill="#F1F3F6"/>
+<use href="#i-cross" x="66" y="244" width="28" height="28"/>
+<text x="80" y="288" font-size="11.5" fill="#444441" text-anchor="middle">医疗</text>
+<circle cx="94" cy="244" r="7" fill="#534AB7"/><circle cx="91.8" cy="244" r="1" fill="#FFFFFF"/><circle cx="94" cy="244" r="1" fill="#FFFFFF"/><circle cx="96.2" cy="244" r="1" fill="#FFFFFF"/>
+<rect x="118" y="240" width="36" height="36" rx="10" fill="#F1F3F6"/>
+<use href="#i-book" x="122" y="244" width="28" height="28"/>
+<text x="136" y="288" font-size="11.5" fill="#444441" text-anchor="middle">教育</text>
+<circle cx="150" cy="244" r="7" fill="#534AB7"/><circle cx="147.8" cy="244" r="1" fill="#FFFFFF"/><circle cx="150" cy="244" r="1" fill="#FFFFFF"/><circle cx="152.2" cy="244" r="1" fill="#FFFFFF"/>
+<rect x="174" y="240" width="36" height="36" rx="10" fill="#F1F3F6"/>
+<use href="#i-plane" x="178" y="244" width="28" height="28"/>
+<text x="192" y="288" font-size="11.5" fill="#444441" text-anchor="middle">旅行</text>
+<circle cx="206" cy="244" r="7" fill="#534AB7"/><circle cx="203.8" cy="244" r="1" fill="#FFFFFF"/><circle cx="206" cy="244" r="1" fill="#FFFFFF"/><circle cx="208.2" cy="244" r="1" fill="#FFFFFF"/>
+<rect x="230" y="240" width="36" height="36" rx="10" fill="#F1F3F6"/>
+<use href="#i-heart" x="234" y="244" width="28" height="28"/>
+<text x="248" y="288" font-size="11.5" fill="#444441" text-anchor="middle">人情</text>
+<circle cx="262" cy="244" r="7" fill="#534AB7"/><circle cx="259.8" cy="244" r="1" fill="#FFFFFF"/><circle cx="262" cy="244" r="1" fill="#FFFFFF"/><circle cx="264.2" cy="244" r="1" fill="#FFFFFF"/>
+<rect x="286" y="240" width="36" height="36" rx="10" fill="#F1F3F6"/>
+<use href="#i-grid" x="290" y="244" width="28" height="28"/>
+<text x="304" y="288" font-size="11.5" fill="#444441" text-anchor="middle">其他</text>
+<circle cx="318" cy="244" r="7" fill="#534AB7"/><circle cx="315.8" cy="244" r="1" fill="#FFFFFF"/><circle cx="318" cy="244" r="1" fill="#FFFFFF"/><circle cx="320.2" cy="244" r="1" fill="#FFFFFF"/>
+
+<rect x="62" y="300" width="36" height="36" rx="10" fill="#F1F3F6"/>
+<use href="#i-star" x="66" y="304" width="28" height="28"/>
+<text x="80" y="348" font-size="11.5" fill="#444441" text-anchor="middle">服饰</text>
+<circle cx="94" cy="304" r="7" fill="#534AB7"/><circle cx="91.8" cy="304" r="1" fill="#FFFFFF"/><circle cx="94" cy="304" r="1" fill="#FFFFFF"/><circle cx="96.2" cy="304" r="1" fill="#FFFFFF"/>
+<rect x="118" y="300" width="36" height="36" rx="10" fill="#F1F3F6"/>
+<use href="#i-star" x="122" y="304" width="28" height="28"/>
+<text x="136" y="348" font-size="11.5" fill="#444441" text-anchor="middle">美容</text>
+<circle cx="150" cy="304" r="7" fill="#534AB7"/><circle cx="147.8" cy="304" r="1" fill="#FFFFFF"/><circle cx="150" cy="304" r="1" fill="#FFFFFF"/><circle cx="152.2" cy="304" r="1" fill="#FFFFFF"/>
+<rect x="174" y="300" width="36" height="36" rx="10" fill="#F1F3F6"/>
+<use href="#i-grid" x="178" y="304" width="28" height="28"/>
+<text x="192" y="348" font-size="11.5" fill="#444441" text-anchor="middle">数码</text>
+<circle cx="206" cy="304" r="7" fill="#534AB7"/><circle cx="203.8" cy="304" r="1" fill="#FFFFFF"/><circle cx="206" cy="304" r="1" fill="#FFFFFF"/><circle cx="208.2" cy="304" r="1" fill="#FFFFFF"/>
+<rect x="230" y="300" width="36" height="36" rx="10" fill="#F1F3F6"/>
+<use href="#i-chart" x="234" y="304" width="28" height="28"/>
+<text x="248" y="348" font-size="11.5" fill="#444441" text-anchor="middle">运动</text>
+<circle cx="262" cy="304" r="7" fill="#534AB7"/><circle cx="259.8" cy="304" r="1" fill="#FFFFFF"/><circle cx="262" cy="304" r="1" fill="#FFFFFF"/><circle cx="264.2" cy="304" r="1" fill="#FFFFFF"/>
+<rect x="286" y="300" width="36" height="36" rx="10" fill="#F1F3F6"/>
+<use href="#i-heart" x="290" y="304" width="28" height="28"/>
+<text x="304" y="348" font-size="11.5" fill="#444441" text-anchor="middle">宠物</text>
+<circle cx="318" cy="304" r="7" fill="#534AB7"/><circle cx="315.8" cy="304" r="1" fill="#FFFFFF"/><circle cx="318" cy="304" r="1" fill="#FFFFFF"/><circle cx="320.2" cy="304" r="1" fill="#FFFFFF"/>
+
+<rect x="62" y="360" width="36" height="36" rx="10" fill="#F1F3F6"/>
+<use href="#i-coin" x="66" y="364" width="28" height="28"/>
+<text x="80" y="408" font-size="11.5" fill="#444441" text-anchor="middle">工资</text>
+<circle cx="94" cy="364" r="7" fill="#534AB7"/><circle cx="91.8" cy="364" r="1" fill="#FFFFFF"/><circle cx="94" cy="364" r="1" fill="#FFFFFF"/><circle cx="96.2" cy="364" r="1" fill="#FFFFFF"/>
+<rect x="118" y="360" width="36" height="36" rx="10" fill="#F1F3F6"/>
+<use href="#i-chart" x="122" y="364" width="28" height="28"/>
+<text x="136" y="408" font-size="11.5" fill="#444441" text-anchor="middle">理财</text>
+<circle cx="150" cy="364" r="7" fill="#534AB7"/><circle cx="147.8" cy="364" r="1" fill="#FFFFFF"/><circle cx="150" cy="364" r="1" fill="#FFFFFF"/><circle cx="152.2" cy="364" r="1" fill="#FFFFFF"/>
+<rect x="174" y="360" width="36" height="36" rx="10" fill="#F1F3F6"/>
+<use href="#i-receipt" x="178" y="364" width="28" height="28"/>
+<text x="192" y="408" font-size="11.5" fill="#444441" text-anchor="middle">报销</text>
+<circle cx="206" cy="364" r="7" fill="#534AB7"/><circle cx="203.8" cy="364" r="1" fill="#FFFFFF"/><circle cx="206" cy="364" r="1" fill="#FFFFFF"/><circle cx="208.2" cy="364" r="1" fill="#FFFFFF"/>
+<rect x="230" y="360" width="36" height="36" rx="10" fill="#FAEEDA" stroke="#BA7517" stroke-width="1.4" stroke-dasharray="4 3"/>
+<path d="M248 370v16M240 378h16" stroke="#BA7517" stroke-width="1.8" stroke-linecap="round"/>
+<text x="248" y="408" font-size="11.5" font-weight="600" fill="#BA7517" text-anchor="middle">新增一级</text>
+
+<text x="62" y="440" font-size="13" font-weight="600" fill="#2C2C2A">餐饮 · 二级分类</text>
+<text x="334" y="440" font-size="11" font-weight="600" fill="#185FA5" text-anchor="end">查看账单 ›</text>
+<g clip-path="url(#screenClip)">
+<rect x="62" y="456" width="46" height="30" rx="15" fill="#185FA5"/>
+<text x="85" y="476" font-size="11.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">全部</text>
+<rect x="114" y="456" width="46" height="30" rx="15" fill="#F1F3F6"/>
+<text x="137" y="476" font-size="11.5" fill="#444441" text-anchor="middle">早餐</text>
+<rect x="166" y="456" width="46" height="30" rx="15" fill="#F1F3F6"/>
+<text x="189" y="476" font-size="11.5" fill="#444441" text-anchor="middle">午餐</text>
+<rect x="218" y="456" width="46" height="30" rx="15" fill="#F1F3F6"/>
+<text x="241" y="476" font-size="11.5" fill="#444441" text-anchor="middle">晚餐</text>
+<rect x="270" y="456" width="76" height="30" rx="15" fill="#FAEEDA" stroke="#BA7517" stroke-width="1.3" stroke-dasharray="4 3"/>
+<text x="308" y="476" font-size="11.5" font-weight="600" fill="#BA7517" text-anchor="middle">+ 新增二级</text>
+</g>
+
+<rect x="62" y="510" width="272" height="64" rx="12" fill="#F7FAFE" stroke="#B5D4F4" stroke-width="0.8"/>
+<circle cx="76" cy="528" r="3" fill="#185FA5"/>
+<text x="86" y="532" font-size="11" fill="#444441">点一级格子 → 切换下方二级分类</text>
+<circle cx="76" cy="552" r="3" fill="#534AB7"/>
+<text x="86" y="556" font-size="11" fill="#444441">点右上角角标 → 编辑 / 删除分类</text>
+<text x="62" y="596" font-size="11" fill="#888780">宫格末尾 + 新增一级 · 标签条末尾 + 新增二级</text>
+
+<path d="M388 108L352 190" stroke="#B4B2A9" stroke-width="0.9" fill="none"/>
+<circle cx="352" cy="190" r="3" fill="#B4B2A9"/>
+<rect x="388" y="60" width="268" height="96" rx="12" fill="#FFFFFF" stroke="#D3D1C7" stroke-width="0.8"/>
+<text x="402" y="86" font-size="13" font-weight="600" fill="#534AB7">格子角标 · 编辑入口</text>
+<text x="402" y="110" font-size="11.5" fill="#444441">右上角圆点 = 编辑 / 删除</text>
+<text x="402" y="132" font-size="11.5" fill="#5F5E5A">沿用现有编辑页，不改校验逻辑</text>
+
+<path d="M388 212L352 210" stroke="#B4B2A9" stroke-width="0.9" fill="none"/>
+<circle cx="352" cy="210" r="3" fill="#B4B2A9"/>
+<rect x="388" y="164" width="268" height="96" rx="12" fill="#FFFFFF" stroke="#D3D1C7" stroke-width="0.8"/>
+<text x="402" y="190" font-size="13" font-weight="600" fill="#185FA5">一级分类 · 五列宫格</text>
+<text x="402" y="214" font-size="11.5" fill="#444441">与记账选分类同款 5 列排布</text>
+<text x="402" y="236" font-size="11.5" fill="#5F5E5A">点格子切换下方二级分类</text>
+
+<path d="M388 316L352 378" stroke="#B4B2A9" stroke-width="0.9" fill="none"/>
+<circle cx="352" cy="378" r="3" fill="#B4B2A9"/>
+<rect x="388" y="268" width="268" height="96" rx="12" fill="#FFFFFF" stroke="#D3D1C7" stroke-width="0.8"/>
+<text x="402" y="294" font-size="13" font-weight="600" fill="#BA7517">新增一级</text>
+<text x="402" y="318" font-size="11.5" fill="#444441">宫格末尾虚线 + 格</text>
+<text x="402" y="340" font-size="11.5" fill="#5F5E5A">点按后打开新增一级分类</text>
+
+<path d="M388 424L352 484" stroke="#B4B2A9" stroke-width="0.9" fill="none"/>
+<circle cx="352" cy="484" r="3" fill="#B4B2A9"/>
+<rect x="388" y="372" width="268" height="104" rx="12" fill="#FFFFFF" stroke="#D3D1C7" stroke-width="0.8"/>
+<text x="402" y="398" font-size="13" font-weight="600" fill="#185FA5">二级分类 · 横向标签条</text>
+<text x="402" y="422" font-size="11.5" fill="#444441">标签条跟随所选一级，点标签选中</text>
+<text x="402" y="444" font-size="11.5" fill="#5F5E5A">末尾 + 新增二级，可横向滚动</text>
+
+<path d="M388 520L352 502" stroke="#B4B2A9" stroke-width="0.9" fill="none"/>
+<circle cx="352" cy="502" r="3" fill="#B4B2A9"/>
+<rect x="388" y="488" width="268" height="104" rx="12" fill="#FFFFFF" stroke="#D3D1C7" stroke-width="0.8"/>
+<text x="402" y="514" font-size="13" font-weight="600" fill="#185FA5">分类详情 · 查看账单</text>
+<text x="402" y="538" font-size="11.5" fill="#444441">二级标题右侧「查看账单」推入明细页</text>
+<text x="402" y="560" font-size="11.5" fill="#5F5E5A">复用现有 CategoryBillsView，无需新页</text>
+<text x="402" y="580" font-size="11.5" fill="#5F5E5A">周期 / 二级筛选 / 搜索 / 批量操作</text>
+</svg>

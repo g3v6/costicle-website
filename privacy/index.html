@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Costicle 隐私政策：本地优先、无账号、无服务器，不收集账目数据。">
+  <title>隐私政策 · Costicle</title>
+  <link rel="stylesheet" href="../site.css">
+  <script src="../nav.js" defer></script>
+</head>
+<body data-root="../">
+<div class="doc-layout">
+    <aside class="doc-toc">
+    <a class="toc-back" href="../index.html">← 返回首页</a>
+    <p class="toc-label">本页目录</p>
+    <nav>
+      <a class="toc-lv2" href="#一、我们收集和使用哪些信息">一、我们收集和使用哪些信息</a>
+      <a class="toc-lv3" href="#1.1-关于购买信息">1.1 关于购买信息</a>
+      <a class="toc-lv3" href="#1.2-关于-iCloud-同步">1.2 关于 iCloud 同步</a>
+      <a class="toc-lv3" href="#1.3-不使用你的数据做这些事">1.3 不使用你的数据做这些事</a>
+      <a class="toc-lv2" href="#二、我们如何共享信息">二、我们如何共享信息</a>
+      <a class="toc-lv2" href="#三、数据存储与保留">三、数据存储与保留</a>
+      <a class="toc-lv2" href="#四、权限说明">四、权限说明</a>
+      <a class="toc-lv2" href="#五、Cookie、SDK-与追踪">五、Cookie、SDK 与追踪</a>
+      <a class="toc-lv2" href="#六、你的权利">六、你的权利</a>
+      <a class="toc-lv2" href="#七、儿童隐私">七、儿童隐私</a>
+      <a class="toc-lv2" href="#八、信息安全">八、信息安全</a>
+      <a class="toc-lv2" href="#九、政策的更新">九、政策的更新</a>
+      <a class="toc-lv2" href="#十、联系我们">十、联系我们</a>
+      <a class="toc-lv2" href="#附：隐私要点速览">附：隐私要点速览</a>
+    </nav>
+  </aside>
+  <div class="doc-body">
+    <main class="site doc">
+    <p class="kicker">LEGAL · 法律文本</p>
+    <h1>Costicle 隐私政策</h1>
+    <p class="meta"><strong>一句话说明</strong>：Costicle不注册、不登录、不运营服务器、不接入广告或统计 SDK。你的账目数据默认只保存在你自己的设备上；只有在你主动开启 iCloud 同步后，数据才会写入<strong>你自己的 iCloud 私有数据库</strong>，我们无法读取。</p>
+<style>
+  .legal-note{margin:22px 0;padding:14px 18px;border-radius:12px;
+    background:var(--fill);font-size:14.5px;border-left:3px solid var(--brand);}
+</style>
+<p><strong>版本</strong>：v1.0</p>
+<p><strong>生效日期</strong>：2026-12-01</p>
+<p><strong>更新日期</strong>：2026-12-01</p>
+<p>本政策说明我们如何处理你的信息。请在使用本 App 前完整阅读；如果你不同意本政策，请不要使用本 App。</p>
+<hr>
+<h2 id="一、我们收集和使用哪些信息">一、我们收集和使用哪些信息</h2>
+<p>我们坚持「能不收集就不收集」。本 App 不要求你提供姓名、手机号、邮箱或身份证号，也不创建用户账号。下表列出本 App 涉及的全部数据类型：</p>
+<table><thead><tr>
+<th>数据类型</th>
+<th>来源</th>
+<th>用途</th>
+<th>存储位置</th>
+</tr></thead><tbody>
+<tr><td>账单内容（金额、日期、分类、备注、标签、退款 / 分期 / 报销信息、定时模板等）</td><td>你主动录入</td><td>记账、查询、统计、预算与提醒</td><td>本机；开启 iCloud 同步后，同时写入你自己的 iCloud 私有库</td></tr>
+<tr><td>账本、预算、资产账户、物品档案、存钱计划、购物清单等业务数据</td><td>你主动录入</td><td>提供对应模块功能</td><td>同上</td></tr>
+<tr><td>凭证照片、物品封面、头像等附件</td><td>你主动拍照或从相册选择</td><td>作为你记录的附件展示</td><td>同上</td></tr>
+<tr><td>账单地点</td><td>仅在你开启「记录账单地点」并授权定位后</td><td>在账单中记录地点名称</td><td>仅写为本机账单字段，不上传给我们的服务器（我们没有服务器）</td></tr>
+<tr><td>本地通知设置</td><td>你在 App 内的设置</td><td>定时记账、存钱计划等到期提醒</td><td>本机；我们也仅发起本地通知，不采集你的设备标识</td></tr>
+<tr><td>Face ID / 设备密码验证状态</td><td>系统生物识别能力</td><td>应用锁，防止他人打开 App</td><td>本机，锁相关设置只存本机，不随 iCloud 同步</td></tr>
+<tr><td>会员购买与权益状态</td><td>Apple App Store / StoreKit</td><td>开通、校验和恢复会员权益</td><td>仅获取交易结果、商品标识、有效期等必要信息；支付信息由 Apple 处理</td></tr>
+<tr><td>设备信息、使用行为、广告标识（IDFA）、崩溃日志</td><td><strong>不收集</strong></td><td>—</td><td>—</td></tr>
+</tbody></table>
+<h3 id="1.1-关于购买信息">1.1 关于购买信息</h3>
+<p>当你购买会员时，支付由 Apple 完成。我们只会收到判断你是否拥有会员权益所必需的信息（例如交易是否成功、商品标识、订阅有效期），<strong>不会接触你的银行卡号、Apple ID 密码或完整支付信息</strong>，也不会把购买信息用于营销。</p>
+<h3 id="1.2-关于-iCloud-同步">1.2 关于 iCloud 同步</h3>
+<p>当前版本 iCloud 同步默认以设置页显示的状态为准。若你开启同步，数据会写入你自己的 iCloud 私有数据库：该数据库由 Apple 托管，属于你的 iCloud 账户，<strong>开发者无法读取</strong>。若你未开启同步，本 App 不向任何服务器上传你的账目内容。</p>
+<h3 id="1.3-不使用你的数据做这些事">1.3 不使用你的数据做这些事</h3>
+<p>我们不会将你的数据用于广告投放、用户画像、自动化营销、模型训练，也不会出售、出租或以任何形式向第三方提供你的账目数据。</p>
+<h2 id="二、我们如何共享信息">二、我们如何共享信息</h2>
+<p>2.1 <strong>原则上不共享。</strong> 我们不出售、不出租、不对外披露你的个人信息或账目内容。</p>
+<p>2.2 以下有限情形除外：</p>
+<ul>
+<li><strong>Apple 系统服务</strong>：App Store 购买结算、你开启后的 iCloud 私有库同步、系统分享面板、系统通知与生物识别能力。这些服务受 Apple 的隐私政策约束。</li>
+<li><strong>你主动分享</strong>：当你使用系统分享功能导出账单、小票或报告时，接收方由你决定，分享出去的内容不再受我们控制。</li>
+<li><strong>法律要求</strong>：在法律明确要求、且我们确有必要配合的情形下依法处理。由于我们不运营服务器、不持有你的账目数据，通常没有可供提供的用户数据。</li>
+</ul>
+<h2 id="三、数据存储与保留">三、数据存储与保留</h2>
+<p>3.1 <strong>存储位置</strong>：你的业务数据保存在设备的本地沙盒数据库中；部分设置保存在 UserDefaults / Keychain；桌面小组件通过 App Group 读取必要数据；Apple Watch 通过 WatchConnectivity 与手机通信，不直连 CloudKit。</p>
+<p>3.2 <strong>保留期限</strong>：由你决定。只要你不删除，数据就会一直保留在本机；你也可以使用「ZIP 完整备份」自行导出并长期保存。删除 App 会一并删除本机数据（已开启 iCloud 同步的，请同时按 Apple 的方式管理云端数据）。</p>
+<p>3.3 <strong>我们无法访问</strong>：在未经你主动开启同步、导出或分享的情况下，我们没有任何途径读取你的账目数据。</p>
+<p>3.4 <strong>备份文件</strong>：ZIP 备份是你自己生成、自己保管的文件。你可以把它存放在 iCloud Drive、本地磁盘或任何你信任的位置；一旦交予第三方，其安全性由你与该第三方负责。</p>
+<h2 id="四、权限说明">四、权限说明</h2>
+<table><thead><tr>
+<th>权限</th>
+<th>何时请求</th>
+<th>用途</th>
+<th>能否关闭</th>
+</tr></thead><tbody>
+<tr><td>相机 / 相册</td><td>你选择拍照或从相册选图时</td><td>添加凭证、封面、头像</td><td>可在系统「设置」中关闭；关闭后仍可手动输入文字</td></tr>
+<tr><td>定位（使用期间）</td><td>你开启「记录账单地点」后</td><td>在账单中记录地点名称，仅存本机</td><td>可随时在系统设置中关闭；关闭后新账单不带地点</td></tr>
+<tr><td>通知</td><td>你使用定时提醒类功能时</td><td>发送本地到期提醒</td><td>可在系统设置中关闭</td></tr>
+<tr><td>Face ID / 设备密码</td><td>你开启应用锁时</td><td>解锁 App</td><td>可在 App 内关闭应用锁</td></tr>
+<tr><td>iCloud</td><td>你主动开启同步时</td><td>多设备同步与换机恢复</td><td>可在 App 设置或系统设置中关闭</td></tr>
+</tbody></table>
+<p>关闭权限只会影响对应功能，不影响其他功能继续使用。</p>
+<h2 id="五、Cookie、SDK-与追踪">五、Cookie、SDK 与追踪</h2>
+<p>5.1 本 App 不是网站，不使用 Cookie；不接入第三方广告、统计、崩溃分析或用户行为追踪 SDK。</p>
+<p>5.2 我们不进行跨应用或跨网站追踪，不请求广告追踪权限（ATT），隐私清单中 <code>NSPrivacyTracking</code> 为 <code>false</code>，<code>NSPrivacyCollectedDataTypes</code> 为空。</p>
+<p>5.3 官网可能使用浏览器自带的本地存储来保存你选择的浅色 / 深色主题，该信息仅保存在你的浏览器中。</p>
+<h2 id="六、你的权利">六、你的权利</h2>
+<p>由于本 App 没有账号体系，你的数据直接掌握在自己手里：</p>
+<ul>
+<li><strong>访问与更正</strong>：在 App 内直接查看、编辑账单、资产、物品等记录；</li>
+<li><strong>删除</strong>：在 App 内删除单条记录，或使用「清空数据」按域删除；</li>
+<li><strong>导出</strong>：随时导出 xlsx / JSON 或 ZIP 完整备份；</li>
+<li><strong>撤回授权</strong>：在 iOS 系统设置中关闭定位、通知、相册、Face ID 等权限；</li>
+<li><strong>停止使用</strong>：删除 App 即删除本机数据；如已开启 iCloud 同步，请一并按 Apple 的说明管理云端数据；</li>
+<li><strong>联系我们</strong>：对本政策或数据处理有疑问，可通过下方方式联系我们。</li>
+</ul>
+<p>若你希望我们协助处理某项请求，请理解：由于我们不持有你的账目数据，我们通常无法代为读取、修改或删除你本机上的内容。</p>
+<h2 id="七、儿童隐私">七、儿童隐私</h2>
+<p>本 App 面向个人记账场景，不面向未满 14 周岁的儿童，也不会故意收集儿童的个人信息。若你发现儿童向我们提供了个人信息，请通过下方方式联系我们，我们会依法处理并删除。</p>
+<h2 id="八、信息安全">八、信息安全</h2>
+<p>我们采取的设计包括：数据默认只存本机、不上传自建服务器；不接入第三方 SDK；应用锁使用系统生物识别；锁相关设置只存本机；ZIP 备份带校验。但没有任何系统能做到绝对安全，请你妥善保管设备、锁屏密码与备份文件，避免把含敏感信息的备份发给不可信的对象。</p>
+<h2 id="九、政策的更新">九、政策的更新</h2>
+<p>我们可能因功能调整或法律政策变化更新本政策。更新后的政策会在本 App 或官网公布并标注新的生效日期。若更新涉及你核心权利的实质变更，我们会通过 App 内提示或官网公告进行合理通知。更新生效后你继续使用本 App，即视为接受更新后的政策。</p>
+<h2 id="十、联系我们">十、联系我们</h2>
+<p>如你对本隐私政策有任何疑问、意见或投诉，请联系：</p>
+<ul>
+<li>开发者：Costicle 开发者</li>
+<li>联系邮箱：g3v62026@outlook.com</li>
+<li>反馈与建议：可在 App「设置 → 关于 → 联系与建议」中复制邮箱或直接发邮件。</li>
+</ul>
+<hr>
+<h2 id="附：隐私要点速览">附：隐私要点速览</h2>
+<table><thead><tr>
+<th>你可能关心的</th>
+<th>答案</th>
+</tr></thead><tbody>
+<tr><td>需要注册账号吗？</td><td>不需要，没有账号体系</td></tr>
+<tr><td>账目数据在哪里？</td><td>默认只在本机；开启 iCloud 同步后在<strong>你自己的</strong>私有库，我们读不到</td></tr>
+<tr><td>开发者能看到我的账单吗？</td><td>不能，我们没有服务器也没有读取途径</td></tr>
+<tr><td>有广告或统计 SDK 吗？</td><td>没有，不埋点、不追踪、不收集设备信息</td></tr>
+<tr><td>定位信息会上传吗？</td><td>不会，只作为账单字段存在本机，可随时关闭</td></tr>
+<tr><td>会员支付信息谁能看到？</td><td>由 Apple 处理，我们只拿到权益校验所需的状态信息</td></tr>
+<tr><td>我能把数据带走吗？</td><td>能，随时导出 xlsx / JSON / ZIP 完整备份</td></tr>
+</tbody></table>
+    <nav class="doc-nav"><span></span><a href="../terms/">使用条款 →</a></nav>
+  </main>
+  <footer class="sitefoot">© Costicle · <a href="../index.html">返回首页</a> · <a href="../terms/">使用条款</a> · <a href="../privacy/">隐私政策</a></footer>
+  </div>
+</div>
+</body>
+</html>

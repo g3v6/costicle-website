@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Costicle介绍短片：三秒记一笔，看清钱去哪了。">
+  <title>介绍短片 · Costicle</title>
+  <link rel="stylesheet" href="../site.css">
+  <script src="../nav.js" defer></script>
+  <style>
+    .film-page { max-width: 900px; margin: 0 auto; padding: 24px 22px 80px; }
+    .film-page h1 { margin-bottom: 6px; }
+    .film-page .lede { color: var(--muted); margin-bottom: 22px; }
+  </style>
+</head>
+<body data-root="..">
+  <main class="film-page">
+    <p class="kicker">FILM</p>
+    <h1>一段短片，认识Costicle</h1>
+    <p class="lede">Keynote 风格自动播放，20 秒看完全部核心能力。也可以点击进度条跳到任意一幕。</p>
+
+    <div class="film-stage" id="stage">
+      <!-- 0 开场 -->
+      <section class="film-scene on" data-ms="2500">
+        <div class="film-opening">
+          <img src="../assets/brand/appicon.png" alt="Costicle">
+          <h2>Costicle</h2>
+          <p>账记清楚，钱才有方向</p>
+        </div>
+      </section>
+      <!-- 1 记一笔 -->
+      <section class="film-scene" data-ms="2500">
+        <img class="phone" src="../assets/shots/02-editor-expense.jpg" alt="记一笔">
+        <div class="cap">三秒记完一笔<small>自研键盘 · 四则运算 · 两级分类宫格</small></div>
+      </section>
+      <!-- 2 数据 -->
+      <section class="film-scene" data-ms="2500">
+        <img class="phone" src="../assets/shots/11-data-overview.jpg" alt="数据统计">
+        <div class="cap">钱去哪了，一眼看清<small>日历热力 · 每日趋势 · 分类构成环形图</small></div>
+      </section>
+      <!-- 3 资产 -->
+      <section class="film-scene" data-ms="2500">
+        <img class="phone" src="../assets/shots/18-assets.jpg" alt="资产账户">
+        <div class="cap">记一笔，余额自己动<small>信用卡已用 / 可用额度 · 转账 · 负债</small></div>
+      </section>
+      <!-- 4 物品 -->
+      <section class="film-scene" data-ms="2500">
+        <img class="phone" src="../assets/shots/21-item-detail.jpg" alt="物品成本曲线">
+        <div class="cap">大件物品，越用越便宜<small>日均成本 · 持有里程碑曲线 · 回收分析</small></div>
+      </section>
+      <!-- 5 存钱 -->
+      <section class="film-scene" data-ms="2500">
+        <img class="phone" src="../assets/shots/23-savings.jpg" alt="存钱计划">
+        <div class="cap">定个目标，每天离它近多少<small>进度环 · 每天存多少 · 记账直接关联</small></div>
+      </section>
+      <!-- 6 预算 -->
+      <section class="film-scene" data-ms="2500">
+        <img class="phone" src="../assets/shots/16-budget.jpg" alt="预算">
+        <div class="cap">预算守门，超支有人喊<small>总预算 + 分类预算 · 按账本或统一 · 80% 预警</small></div>
+      </section>
+      <!-- 7 结尾 -->
+      <section class="film-scene" data-ms="2500">
+        <div class="film-opening">
+          <img src="../assets/brand/mascot.png" alt="Costicle吉祥物">
+          <h2>开始记账吧</h2>
+          <p>数据只在你手里 · 本地优先 · 免费</p>
+        </div>
+      </section>
+    </div>
+
+    <div class="film-bar">
+      <button class="ctl" id="film-toggle" type="button">暂停</button>
+      <div class="dots" id="dots"></div>
+      <button class="ctl" id="film-restart" type="button">重播</button>
+    </div>
+    <p class="film-hint">提示：短片基于真实界面截图编排；喜欢逐页细看的话，<a href="../docs/">功能文档</a>里有每一项的完整说明。</p>
+  </main>
+
+  <footer class="sitefoot" style="max-width:900px;margin:0 auto;padding:0 22px 80px;">© Costicle · 账记清楚，钱才有方向</footer>
+
+  <script>
+    (function () {
+      var scenes = Array.prototype.slice.call(document.querySelectorAll('.film-scene'));
+      var dotsBox = document.getElementById('dots');
+      var stage = document.getElementById('stage');
+      var toggleBtn = document.getElementById('film-toggle');
+      var restartBtn = document.getElementById('film-restart');
+      var current = 0;
+      var playing = true;
+      var timer = null;
+
+      var dots = scenes.map(function (s, i) {
+        var b = document.createElement('button');
+        b.className = 'dot' + (i === 0 ? ' on playing' : '');
+        b.type = 'button';
+        b.setAttribute('aria-label', '跳到第 ' + (i + 1) + ' 幕');
+        b.addEventListener('click', function () { go(i); });
+        dotsBox.appendChild(b);
+        return b;
+      });
+
+      function arm(i) {
+        var scene = scenes[i];
+        var ms = parseInt(scene.dataset.ms, 10) || 2500;
+        var dot = dots[i];
+        dot.classList.remove('playing');
+        dot.style.setProperty('--ms', ms + 'ms');
+        void dot.offsetWidth;
+        dot.classList.add('playing');
+        timer = setTimeout(function () { go((i + 1) % scenes.length); }, ms);
+      }
+
+      function stopTimer() { if (timer) { clearTimeout(timer); timer = null; } }
+
+      function go(i) {
+        stopTimer();
+        scenes[current].classList.remove('on');
+        dots[current].classList.remove('on', 'playing');
+        current = i;
+        scenes[current].classList.add('on');
+        if (playing) arm(current);
+        else dots[current].classList.add('on');
+      }
+
+      function setPlaying(p) {
+        playing = p;
+        toggleBtn.textContent = p ? '暂停' : '播放';
+        if (p) { arm(current); }
+        else {
+          stopTimer();
+          dots[current].classList.remove('playing'); // 暂停时该段填满停住
+        }
+      }
+
+      toggleBtn.addEventListener('click', function () { setPlaying(!playing); });
+      restartBtn.addEventListener('click', function () { playing = true; toggleBtn.textContent = '暂停'; go(0); });
+
+      // 点击舞台切换播放（像视频那样）
+      stage.addEventListener('click', function (e) {
+        if (e.target.closest('.film-bar')) return;
+        setPlaying(!playing);
+      });
+
+      arm(0);
+    })();
+  </script>
+</body>
+</html>
