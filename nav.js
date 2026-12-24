@@ -8,6 +8,7 @@
     { href: 'index.html', label: '首页', home: true },
     { href: 'docs/', label: '功能文档' },
     { href: 'film/', label: '短片' },
+    { href: 'support/', label: '支持' },
   ];
   var THEME_KEY = 'dada-theme';
 
@@ -52,7 +53,7 @@
     var full = siteRoot + l.href;
     var pathname = location.pathname;
     var on = l.home
-      ? !(pathname.indexOf('/docs/') !== -1 || pathname.indexOf('/film/') !== -1)
+      ? !['/docs/', '/film/', '/support/', '/terms/', '/privacy/'].some(function (p) { return pathname.indexOf(p) !== -1; })
       : pathname.indexOf('/' + l.href) !== -1;
     return '<a href="' + full + '"' + (on ? ' class="on"' : '') + '>' + l.label + '</a>';
   }).join('');
