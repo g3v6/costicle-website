@@ -8,7 +8,8 @@
     { href: 'index.html', label: '首页', home: true },
     { href: 'docs/', label: '功能文档' },
     { href: 'film/', label: '短片' },
-    { href: 'support/', label: '支持' },
+    { href: 'member/', label: '会员' },
+    { href: 'support/', label: '联系' },
   ];
   var THEME_KEY = 'dada-theme';
 
@@ -33,7 +34,7 @@
     '.sk-theme:hover{background:var(--fill,rgba(12,13,16,.04));color:var(--text,#0c0d10);}',
     '.sk-nav--hidden{transform:translateY(-100%);}',
     'body{padding-top:64px !important;}',
-    '@media (max-width:640px){.sk-brand b{font-size:14px;}.sk-links a{padding:8px 9px;font-size:13.5px;}.sk-nav{padding:0 14px;}}',
+    '@media (max-width:640px){.sk-brand b{font-size:14px;}.sk-links a{padding:8px 9px;font-size:13.5px;}.sk-nav{padding:0 16px;}}',
   ].join('');
   var styleEl = document.createElement('style');
   styleEl.textContent = css;
@@ -53,7 +54,7 @@
     var full = siteRoot + l.href;
     var pathname = location.pathname;
     var on = l.home
-      ? !['/docs/', '/film/', '/support/', '/terms/', '/privacy/'].some(function (p) { return pathname.indexOf(p) !== -1; })
+      ? !['/docs/', '/film/', '/member/', '/support/', '/terms/', '/privacy/'].some(function (p) { return pathname.indexOf(p) !== -1; })
       : pathname.indexOf('/' + l.href) !== -1;
     return '<a href="' + full + '"' + (on ? ' class="on"' : '') + '>' + l.label + '</a>';
   }).join('');
